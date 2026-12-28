@@ -67,5 +67,3 @@ I love building software where **clean engineering, applied AI, and thoughtful U
 <div align="center">
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=DevonyRamirez&bg_color=131018&title_color=F7838D&text_color=EDEAF6&border_color=2B2436&include_all_commits=true&count_private=true&layout=compact)
-
-</div>
