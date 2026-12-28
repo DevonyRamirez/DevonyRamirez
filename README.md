@@ -62,8 +62,3 @@ I love building software where **clean engineering, applied AI, and thoughtful U
 ![n8n](https://img.shields.io/badge/n8n-F7838D?style=flat-square&logo=n8n&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-FDE2A3?style=flat-square&logo=vercel&logoColor=1E1926)
 
----
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=DevonyRamirez&bg_color=131018&title_color=F7838D&text_color=EDEAF6&border_color=2B2436&include_all_commits=true&count_private=true&layout=compact)
