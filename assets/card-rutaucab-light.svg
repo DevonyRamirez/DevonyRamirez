@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="236" viewBox="0 0 388 236" fill="none" role="img" aria-label="RutaUCAB — Interactive curriculum and prerequisite planner for UCAB students. Live project by Devony Ramírez.">
+  <defs>
+    <pattern id="g-r-l" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#241F2E" fill-opacity="0.08" />
+    </pattern>
+    <radialGradient id="gl-r-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 40) scale(180 120)">
+      <stop offset="0%" stop-color="#8FD3F4" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#8FD3F4" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="c-r-l"><rect x="4" y="4" width="380" height="228" rx="20" /></clipPath>
+  </defs>
+  <style>
+    .s { font-family: 'Onest', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .m { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes flow { 0% { stroke-dashoffset: 32; } 100% { stroke-dashoffset: 0; } }
+    @keyframes glowNode { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+    .w { animation: flow 2.2s linear infinite; }
+    .n1 { animation: glowNode 3s ease-in-out 0s infinite; }
+    .n2 { animation: glowNode 3s ease-in-out 0.9s infinite; }
+    .n3 { animation: glowNode 3s ease-in-out 1.8s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="4" y="4" width="380" height="228" rx="20" fill="#FFFDF9" stroke="#241F2E" stroke-opacity="0.10" stroke-width="1.3" />
+  <g clip-path="url(#c-r-l)">
+    <rect x="4" y="4" width="380" height="228" fill="url(#g-r-l)" />
+    <rect x="4" y="4" width="380" height="228" fill="url(#gl-r-l)" />
+
+    <rect x="22" y="20" width="60" height="22" rx="11" fill="#ECFBF3" stroke="#7BC8A0" stroke-opacity="0.65" stroke-width="1" />
+    <circle cx="34" cy="31" r="3" fill="#22C55E" />
+    <text x="43" y="35" class="m" font-size="10" font-weight="600" fill="#1E704B">LIVE</text>
+    <text x="364" y="35" text-anchor="end" class="m" font-size="12" fill="#5C5466">↗</text>
+
+    <path d="M 118 88 C 145 88, 145 68, 172 68" stroke="#18648E" stroke-opacity="0.55" stroke-width="1.8" stroke-dasharray="4 4" fill="none" class="w" />
+    <path d="M 118 88 C 145 88, 145 108, 172 108" stroke="#7D5CE0" stroke-opacity="0.5" stroke-width="1.8" stroke-dasharray="4 4" fill="none" class="w" />
+    <path d="M 244 68 C 266 68, 266 88, 286 88" stroke="#D64E5D" stroke-opacity="0.6" stroke-width="1.8" stroke-dasharray="4 4" fill="none" class="w" />
+
+    <rect x="52" y="72" width="66" height="32" rx="9" fill="#FFFFFF" stroke="#8FD3F4" stroke-width="1.3" class="n1" />
+    <text x="85" y="92" text-anchor="middle" class="m" font-size="10" fill="#18648E">SEM 01</text>
+
+    <rect x="172" y="52" width="72" height="32" rx="9" fill="#FFFFFF" stroke="#8FD3F4" stroke-width="1.3" class="n2" />
+    <text x="208" y="72" text-anchor="middle" class="m" font-size="10" fill="#18648E">SEM 04</text>
+
+    <rect x="172" y="92" width="72" height="32" rx="9" fill="#FFFFFF" stroke="#B59EF5" stroke-width="1.2" />
+    <text x="208" y="112" text-anchor="middle" class="m" font-size="10" fill="#5F3EC4">ELECT</text>
+
+    <rect x="286" y="72" width="54" height="32" rx="9" fill="#FFF0F2" stroke="#F7838D" stroke-width="1.3" class="n3" />
+    <text x="313" y="92" text-anchor="middle" class="m" font-size="10" font-weight="700" fill="#C43C4E">ING</text>
+
+    <text x="22" y="166" class="s" font-size="19" font-weight="800" fill="#221C2A" letter-spacing="-0.4">RutaUCAB</text>
+    <text x="22" y="187" class="s" font-size="12.5" fill="#5C5466">Interactive curriculum &amp; prerequisite planner</text>
+    <text x="22" y="213" class="m" font-size="10.5" fill="#18648E">TypeScript · UX/UI · UCAB</text>
+  </g>
+</svg>

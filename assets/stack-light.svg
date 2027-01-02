@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" fill="none" role="img" aria-label="Tech Stack: Frontend and Product (TypeScript, React, Next.js, Angular, Tailwind CSS, Figma), Backend and Data (Node.js, PostgreSQL, PL/pgSQL, MongoDB, Java, C++), Applied AI and Cloud (Google Gemini, Claude Code, MCPs, n8n, Cloudflare, Docker, Vercel).">
+  <defs>
+    <pattern id="g-s-l" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#241F2E" fill-opacity="0.07" />
+    </pattern>
+  </defs>
+  <style>
+    .s { font-family: 'Onest', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .m { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes rise { 0% { opacity: 0; transform: translateY(8px); } 100% { opacity: 1; transform: translateY(0px); } }
+    .c1 { animation: rise 0.55s ease-out 0.05s backwards; }
+    .c2 { animation: rise 0.55s ease-out 0.16s backwards; }
+    .c3 { animation: rise 0.55s ease-out 0.27s backwards; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <!-- Column 1: Frontend & Product -->
+  <g class="c1" transform="translate(8, 8)">
+    <rect x="0" y="0" width="380" height="184" rx="20" fill="#FFFDF9" stroke="#241F2E" stroke-opacity="0.10" stroke-width="1.3" />
+    <rect x="0" y="0" width="380" height="184" rx="20" fill="url(#g-s-l)" />
+    <circle cx="26" cy="30" r="4.5" fill="#D64E5D" />
+    <text x="40" y="35" class="s" font-size="15" font-weight="800" fill="#221C2A">Frontend &amp; Product</text>
+
+    <rect x="22" y="58" width="106" height="30" rx="15" fill="#FFF0F2" stroke="#F7838D" stroke-opacity="0.55" stroke-width="1" />
+    <text x="75" y="77" text-anchor="middle" class="m" font-size="11.5" font-weight="600" fill="#C43C4E">TypeScript</text>
+
+    <rect x="138" y="58" width="76" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="176" y="77" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">React</text>
+
+    <rect x="224" y="58" width="84" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="266" y="77" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">Next.js</text>
+
+    <rect x="22" y="98" width="88" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="66" y="117" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">Angular</text>
+
+    <rect x="120" y="98" width="122" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="181" y="117" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">Tailwind CSS</text>
+
+    <rect x="252" y="98" width="74" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="289" y="117" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">Figma</text>
+
+    <text x="22" y="160" class="s" font-size="11.5" fill="#5C5466">Interfaces, design systems &amp; interactive UI</text>
+  </g>
+
+  <!-- Column 2: Backend & Data -->
+  <g class="c2" transform="translate(410, 8)">
+    <rect x="0" y="0" width="380" height="184" rx="20" fill="#FFFDF9" stroke="#241F2E" stroke-opacity="0.10" stroke-width="1.3" />
+    <rect x="0" y="0" width="380" height="184" rx="20" fill="url(#g-s-l)" />
+    <circle cx="26" cy="30" r="4.5" fill="#18648E" />
+    <text x="40" y="35" class="s" font-size="15" font-weight="800" fill="#221C2A">Backend &amp; Data</text>
+
+    <rect x="22" y="58" width="110" height="30" rx="15" fill="#EDF8FF" stroke="#8FD3F4" stroke-opacity="0.65" stroke-width="1" />
+    <text x="77" y="77" text-anchor="middle" class="m" font-size="11.5" font-weight="600" fill="#18648E">PostgreSQL</text>
+
+    <rect x="142" y="58" width="96" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="190" y="77" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">PL/pgSQL</text>
+
+    <rect x="248" y="58" width="84" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="290" y="77" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">Node.js</text>
+
+    <rect x="22" y="98" width="94" height="30" rx="15" fill="#ECFBF3" stroke="#7BC8A0" stroke-opacity="0.6" stroke-width="1" />
+    <text x="69" y="117" text-anchor="middle" class="m" font-size="11.5" fill="#1E704B">MongoDB</text>
+
+    <rect x="126" y="98" width="70" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="161" y="117" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">Java</text>
+
+    <rect x="206" y="98" width="64" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="238" y="117" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">C++</text>
+
+    <text x="22" y="160" class="s" font-size="11.5" fill="#5C5466">Relational modeling, APIs &amp; stored logic</text>
+  </g>
+
+  <!-- Column 3: Applied AI & Cloud -->
+  <g class="c3" transform="translate(812, 8)">
+    <rect x="0" y="0" width="380" height="184" rx="20" fill="#FFFDF9" stroke="#241F2E" stroke-opacity="0.10" stroke-width="1.3" />
+    <rect x="0" y="0" width="380" height="184" rx="20" fill="url(#g-s-l)" />
+    <circle cx="26" cy="30" r="4.5" fill="#7D5CE0" />
+    <text x="40" y="35" class="s" font-size="15" font-weight="800" fill="#221C2A">Applied AI &amp; Cloud</text>
+
+    <rect x="22" y="58" width="84" height="30" rx="15" fill="#F4F0FF" stroke="#B59EF5" stroke-opacity="0.6" stroke-width="1" />
+    <text x="64" y="77" text-anchor="middle" class="m" font-size="11.5" font-weight="600" fill="#5F3EC4">Gemini</text>
+
+    <rect x="116" y="58" width="116" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="174" y="77" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">Claude Code</text>
+
+    <rect x="242" y="58" width="68" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="276" y="77" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">MCPs</text>
+
+    <rect x="22" y="98" width="58" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="51" y="117" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">n8n</text>
+
+    <rect x="90" y="98" width="104" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="142" y="117" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">Cloudflare</text>
+
+    <rect x="204" y="98" width="76" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="242" y="117" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">Docker</text>
+
+    <rect x="290" y="98" width="70" height="30" rx="15" fill="#FFFFFF" stroke="#241F2E" stroke-opacity="0.12" stroke-width="1" />
+    <text x="325" y="117" text-anchor="middle" class="m" font-size="11.5" fill="#221C2A">Vercel</text>
+
+    <text x="22" y="160" class="s" font-size="11.5" fill="#5C5466">Agent workflows, tool servers &amp; edge deploys</text>
+  </g>
+</svg>
